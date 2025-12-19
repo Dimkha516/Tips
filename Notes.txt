@@ -1,0 +1,4 @@
+Claude Code For VS Code login issue solution: 
+-- Settings Button, Command Palette
+-- Tape Claude Code: Logout
+-- Reload VS Code: Ctrl+Shift+P => Reload Window
